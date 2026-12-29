@@ -139,8 +139,7 @@ function App() {
             </div>
 
             <p className="max-w-2xl text-center text-gray-500">
-              Tykkään uusien teknologioiden oppimisesta ja käytännön projektien
-              toteuttamisesta – löydät esimerkkejä töistäni alta.
+              Rakennan sovelluksia ja olen kiinnostunut tekoälystä ja siitä, miten järjestelmät toimivat pinnan alla
             </p>
 
             <div className="flex items-center gap-4">
