@@ -10,7 +10,8 @@
       "Python",
       "React",
       "Flask",
-      "Yolo"
+      "Yolo",
+      "API"
     ]
   },
   {
@@ -21,7 +22,8 @@
     "github": "https://github.com/Saow/Shelly3Pro-porssisahko",
     "demo": "",
     "techStack": [
-      "Espruino"
+      "Espruino",
+      "API"
     ]
   },
   {
@@ -67,7 +69,8 @@
     "techStack": [
       "Javascript",
       "HTML",
-      "CSS"
+      "CSS",
+      "API"
     ]
   },
   {
