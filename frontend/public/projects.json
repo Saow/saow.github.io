@@ -90,7 +90,7 @@
     "name": "Ravintola Nettisivut",
     "description": "Tein asiakkaalle nettisivut hänen toiveidensa mukaan.",
     "image": "./ravintola.png",
-    "demo": "https://malakairavintola.fi",
+    "demo": "https://saow.github.io/ravintola/",
     "techStack": [
       "HTML",
       "CSS"
