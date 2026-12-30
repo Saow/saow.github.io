@@ -27,14 +27,14 @@
     ]
   },
   {
-    "id": 4,
-    "name": "Treeni+",
-    "description": "Treeniplus on kuntosali treenaus-PWA-sovellus. Siellä on lista erilaisista kuntosali harjoituksista, joita voit tehdä, ja voit merkitä sarjat, kun olet tehnyt ne.",
-    "image": "./TreeniPlus.png",
-    "github": "",
-    "demo": "https://treeniplus.vercel.app/",
+    "id": 3,
+    "name": "Ravintola Nettisivut",
+    "description": "Tein asiakkaalle nettisivut hänen toiveidensa mukaan.",
+    "image": "./ravintola.png",
+    "demo": "https://saow.github.io/ravintola/",
     "techStack": [
-      "React"
+      "HTML",
+      "CSS"
     ]
   },
   {
@@ -43,20 +43,10 @@
     "description": "Reppu oli ryhmä kouluprojekti. Teimme laiterekisteröintijärjestelmän tietokannan kanssa. Käyttäjätunnukset: admin:admin rekisteröintikoodi on 1234",
     "image": "./reppu.png",
     "github": "",
-    "demo": "https://reppu.numsam22.treok.io/",
+    "demo": "",
     "techStack": [
       "PHP",
       "MySQL"
-    ]
-  },
-  {
-    "id": 4,
-    "name": "GadolCar",
-    "description": "GadolCar on ensimmäinen React-projektini. Se on autovuokrauspalvelu.",
-    "image": "./gadolcar.png",
-    "demo": "https://gadolcar.vercel.app",
-    "techStack": [
-      "React"
     ]
   },
   {
@@ -87,13 +77,23 @@
   },
   {
     "id": 7,
-    "name": "Ravintola Nettisivut",
-    "description": "Tein asiakkaalle nettisivut hänen toiveidensa mukaan.",
-    "image": "./ravintola.png",
-    "demo": "https://saow.github.io/ravintola/",
+    "name": "Treeni+",
+    "description": "Treeniplus on kuntosali treenaus-PWA-sovellus. Siellä on lista erilaisista kuntosali harjoituksista, joita voit tehdä, ja voit merkitä sarjat, kun olet tehnyt ne.",
+    "image": "./TreeniPlus.png",
+    "github": "",
+    "demo": "https://treeniplus.vercel.app/",
     "techStack": [
-      "HTML",
-      "CSS"
+      "React"
+    ]
+  },
+    {
+    "id": 4,
+    "name": "GadolCar",
+    "description": "GadolCar on ensimmäinen React-projektini. Se on autovuokrauspalvelu.",
+    "image": "./gadolcar.png",
+    "demo": "https://gadolcar.vercel.app",
+    "techStack": [
+      "React"
     ]
   }
 ]
